@@ -367,7 +367,7 @@
             "open_issues": 31,
             "owner": "posva",
             "repo": "vim-vue",
-            "stars": 1274,
+            "stars": 1273,
             "topics": [
               "vim",
               "vue"
@@ -1076,7 +1076,7 @@
                 "open_issues": 301,
                 "owner": "antvis",
                 "repo": "F2",
-                "stars": 7995,
+                "stars": 7996,
                 "topics": [
                   "antv",
                   "charts",
@@ -1584,7 +1584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:35:46.985Z",
+    "last_updated": "2026-12-02T12:23:42.816Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Weex guides, articles, sites, tools, projects and resources. ",
